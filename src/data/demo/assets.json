@@ -1,0 +1,1200 @@
+[
+  {
+    "id": "HLQKrW-rqrf",
+    "addedAt": "2024-06-12T17:57:07.598Z",
+    "encodings": [
+      {
+        "width": 1920,
+        "height": 872,
+        "bitrate": 3500,
+        "framerate": 24,
+        "tag": "1080p",
+        "supersript": "HD",
+        "referenceHeight": 1080
+      },
+      {
+        "width": 1280,
+        "height": 580,
+        "bitrate": 2500,
+        "framerate": 24,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 640,
+        "height": 290,
+        "bitrate": 1000,
+        "framerate": 24,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 256,
+        "height": 116,
+        "bitrate": 250,
+        "framerate": 24,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "Od7PbjTYPJi",
+    "addedAt": "2024-04-04T20:22:31.437Z",
+    "encodings": [
+      {
+        "width": 1920,
+        "height": 798,
+        "bitrate": 2500,
+        "framerate": 23.98,
+        "tag": "1080p",
+        "supersript": "HD"
+      },
+      {
+        "width": 1280,
+        "height": 532,
+        "bitrate": 2000,
+        "framerate": 23.98,
+        "tag": "720p",
+        "supersript": ""
+      },
+      {
+        "width": 640,
+        "height": 266,
+        "bitrate": 800,
+        "framerate": 23.98,
+        "tag": "360p",
+        "supersript": ""
+      },
+      {
+        "width": 256,
+        "height": 106,
+        "bitrate": 200,
+        "framerate": 23.98,
+        "tag": "144p",
+        "supersript": ""
+      }
+    ]
+  },
+  {
+    "id": "C2o6Fh4wCy5",
+    "addedAt": "2024-06-15T10:28:26.993Z",
+    "encodings": [
+      {
+        "width": 1920,
+        "height": 872,
+        "bitrate": 3500,
+        "framerate": 24,
+        "tag": "1080p",
+        "supersript": "HD",
+        "referenceHeight": 1080
+      },
+      {
+        "width": 1280,
+        "height": 580,
+        "bitrate": 2500,
+        "framerate": 24,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 640,
+        "height": 290,
+        "bitrate": 1000,
+        "framerate": 24,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 256,
+        "height": 116,
+        "bitrate": 250,
+        "framerate": 24,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "n0nOWSuZ4UC",
+    "addedAt": "2024-06-12T17:37:43.009Z",
+    "encodings": [
+      {
+        "width": 1920,
+        "height": 872,
+        "bitrate": 3500,
+        "framerate": 24,
+        "tag": "1080p",
+        "supersript": "HD",
+        "referenceHeight": 1080
+      },
+      {
+        "width": 1280,
+        "height": 580,
+        "bitrate": 2500,
+        "framerate": 24,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 640,
+        "height": 290,
+        "bitrate": 1000,
+        "framerate": 24,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 256,
+        "height": 116,
+        "bitrate": 250,
+        "framerate": 24,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "c0ldwUiDcMZ",
+    "addedAt": "2024-06-16T21:43:27.189Z",
+    "encodings": [
+      {
+        "width": 3840,
+        "height": 2160,
+        "bitrate": 6000,
+        "framerate": 59.94,
+        "tag": "2160p",
+        "supersript": "4k",
+        "referenceHeight": 2160
+      },
+      {
+        "width": 2560,
+        "height": 1440,
+        "bitrate": 5000,
+        "framerate": 59.94,
+        "tag": "1440p",
+        "supersript": "HD",
+        "referenceHeight": 1440
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "bitrate": 3500,
+        "framerate": 59.94,
+        "tag": "1080p",
+        "supersript": "HD",
+        "referenceHeight": 1080
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "bitrate": 2500,
+        "framerate": 59.94,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 854,
+        "height": 480,
+        "bitrate": 1500,
+        "framerate": 30,
+        "tag": "480p",
+        "supersript": "",
+        "referenceHeight": 480
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "bitrate": 1000,
+        "framerate": 30,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 426,
+        "height": 240,
+        "bitrate": 500,
+        "framerate": 30,
+        "tag": "240p",
+        "supersript": "",
+        "referenceHeight": 240
+      },
+      {
+        "width": 256,
+        "height": 144,
+        "bitrate": 250,
+        "framerate": 30,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "Fg_thw1-uqU",
+    "addedAt": "2024-07-03T10:15:14.637Z",
+    "encodings": [
+      {
+        "width": 3840,
+        "height": 1920,
+        "bitrate": 6000,
+        "framerate": 24,
+        "tag": "2160p",
+        "supersript": "4k"
+      },
+      {
+        "width": 2560,
+        "height": 1280,
+        "bitrate": 5000,
+        "framerate": 24,
+        "tag": "1440p",
+        "supersript": "HD"
+      },
+      {
+        "width": 1920,
+        "height": 960,
+        "bitrate": 3500,
+        "framerate": 24,
+        "tag": "1080p",
+        "supersript": "HD"
+      },
+      {
+        "width": 1280,
+        "height": 640,
+        "bitrate": 2500,
+        "framerate": 24,
+        "tag": "720p",
+        "supersript": ""
+      },
+      {
+        "width": 854,
+        "height": 426,
+        "bitrate": 1500,
+        "framerate": 24,
+        "tag": "480p",
+        "supersript": ""
+      },
+      {
+        "width": 640,
+        "height": 320,
+        "bitrate": 1000,
+        "framerate": 24,
+        "tag": "360p",
+        "supersript": ""
+      },
+      {
+        "width": 426,
+        "height": 212,
+        "bitrate": 500,
+        "framerate": 24,
+        "tag": "240p",
+        "supersript": ""
+      },
+      {
+        "width": 256,
+        "height": 128,
+        "bitrate": 250,
+        "framerate": 24,
+        "tag": "144p",
+        "supersript": ""
+      }
+    ]
+  },
+  {
+    "id": "ujtbuc9UR3P",
+    "addedAt": "2024-07-15T11:39:12.240Z",
+    "encodings": [
+      {
+        "width": 3840,
+        "height": 2160,
+        "bitrate": 6000,
+        "framerate": 59.94,
+        "tag": "2160p",
+        "supersript": "4k"
+      },
+      {
+        "width": 2560,
+        "height": 1440,
+        "bitrate": 5000,
+        "framerate": 59.94,
+        "tag": "1440p",
+        "supersript": "HD"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "bitrate": 3500,
+        "framerate": 59.94,
+        "tag": "1080p",
+        "supersript": "HD"
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "bitrate": 2500,
+        "framerate": 59.94,
+        "tag": "720p",
+        "supersript": ""
+      },
+      {
+        "width": 854,
+        "height": 480,
+        "bitrate": 1500,
+        "framerate": 30,
+        "tag": "480p",
+        "supersript": ""
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "bitrate": 1000,
+        "framerate": 30,
+        "tag": "360p",
+        "supersript": ""
+      },
+      {
+        "width": 426,
+        "height": 238,
+        "bitrate": 500,
+        "framerate": 30,
+        "tag": "240p",
+        "supersript": ""
+      },
+      {
+        "width": 256,
+        "height": 144,
+        "bitrate": 250,
+        "framerate": 30,
+        "tag": "144p",
+        "supersript": ""
+      }
+    ]
+  },
+  {
+    "id": "hfGA5kRN0A7",
+    "addedAt": "2024-07-15T12:12:20.780Z",
+    "encodings": [
+      {
+        "width": 1216,
+        "height": 2160,
+        "bitrate": 6000,
+        "framerate": 30,
+        "tag": "2160p",
+        "supersript": "4k",
+        "referenceHeight": 2160
+      },
+      {
+        "width": 810,
+        "height": 1440,
+        "bitrate": 5000,
+        "framerate": 30,
+        "tag": "1440p",
+        "supersript": "HD",
+        "referenceHeight": 1440
+      },
+      {
+        "width": 608,
+        "height": 1080,
+        "bitrate": 3500,
+        "framerate": 30,
+        "tag": "1080p",
+        "supersript": "HD",
+        "referenceHeight": 1080
+      },
+      {
+        "width": 404,
+        "height": 720,
+        "bitrate": 2500,
+        "framerate": 30,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 270,
+        "height": 480,
+        "bitrate": 1500,
+        "framerate": 30,
+        "tag": "480p",
+        "supersript": "",
+        "referenceHeight": 480
+      },
+      {
+        "width": 202,
+        "height": 360,
+        "bitrate": 1000,
+        "framerate": 30,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 134,
+        "height": 238,
+        "bitrate": 500,
+        "framerate": 30,
+        "tag": "240p",
+        "supersript": "",
+        "referenceHeight": 240
+      },
+      {
+        "width": 80,
+        "height": 144,
+        "bitrate": 250,
+        "framerate": 30,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "qyCRPfq5dqN",
+    "addedAt": "2024-07-18T07:52:50.217Z",
+    "encodings": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "bitrate": 3500,
+        "framerate": 23.98,
+        "tag": "1080p",
+        "supersript": "HD",
+        "referenceHeight": 1080
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "bitrate": 2500,
+        "framerate": 23.98,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "bitrate": 1000,
+        "framerate": 23.98,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 256,
+        "height": 144,
+        "bitrate": 250,
+        "framerate": 23.98,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "09FzuIegOe1",
+    "addedAt": "2024-12-18T14:54:36.977Z",
+    "encodings": [
+      {
+        "width": 1920,
+        "height": 822,
+        "bitrate": 3500,
+        "framerate": 24,
+        "tag": "1080p",
+        "supersript": "HD",
+        "referenceHeight": 1080
+      },
+      {
+        "width": 1280,
+        "height": 548,
+        "bitrate": 2500,
+        "framerate": 24,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 640,
+        "height": 274,
+        "bitrate": 1000,
+        "framerate": 24,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 256,
+        "height": 108,
+        "bitrate": 250,
+        "framerate": 24,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "qj4awgAXvz9",
+    "addedAt": "2025-01-02T17:37:39.932Z",
+    "encodings": [
+      {
+        "width": 1280,
+        "height": 544,
+        "bitrate": 2500,
+        "framerate": 24,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 640,
+        "height": 272,
+        "bitrate": 1000,
+        "framerate": 24,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 256,
+        "height": 108,
+        "bitrate": 250,
+        "framerate": 24,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "BOxEbOGta6t",
+    "addedAt": "2025-01-02T17:48:41.591Z",
+    "encodings": [
+      {
+        "width": 256,
+        "height": 144,
+        "bitrate": 250,
+        "framerate": 30,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "lszX0PY1PAI",
+    "addedAt": "2025-02-01T19:40:22.249Z",
+    "encodings": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "bitrate": 3500,
+        "framerate": 30,
+        "tag": "1080p",
+        "supersript": "HD",
+        "referenceHeight": 1080
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "bitrate": 2500,
+        "framerate": 30,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "bitrate": 1000,
+        "framerate": 30,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 256,
+        "height": 144,
+        "bitrate": 250,
+        "framerate": 30,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "9jYSgkCgJZb",
+    "addedAt": "2025-02-01T19:56:33.484Z",
+    "encodings": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "bitrate": 3500,
+        "framerate": 23.98,
+        "tag": "1080p",
+        "supersript": "HD",
+        "referenceHeight": 1080
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "bitrate": 2500,
+        "framerate": 23.98,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "bitrate": 1000,
+        "framerate": 23.98,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 256,
+        "height": 144,
+        "bitrate": 250,
+        "framerate": 23.98,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "SVvBDHy8JRr",
+    "addedAt": "2025-02-02T15:40:36.334Z",
+    "encodings": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "bitrate": 3500,
+        "framerate": 29.97,
+        "tag": "1080p",
+        "supersript": "HD",
+        "referenceHeight": 1080
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "bitrate": 2500,
+        "framerate": 29.97,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "bitrate": 1000,
+        "framerate": 29.97,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 256,
+        "height": 144,
+        "bitrate": 250,
+        "framerate": 29.97,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "6IoJ5awsxE0",
+    "addedAt": "2024-05-09T19:41:25.723Z",
+    "encodings": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "bitrate": 2500,
+        "framerate": 23.98,
+        "tag": "1080p",
+        "supersript": "HD"
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "bitrate": 2000,
+        "framerate": 23.98,
+        "tag": "720p",
+        "supersript": ""
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "bitrate": 800,
+        "framerate": 23.98,
+        "tag": "360p",
+        "supersript": ""
+      },
+      {
+        "width": 256,
+        "height": 144,
+        "bitrate": 200,
+        "framerate": 23.98,
+        "tag": "144p",
+        "supersript": ""
+      }
+    ]
+  },
+  {
+    "id": "eoR_Q851HRo",
+    "addedAt": "2024-07-15T09:02:58.433Z",
+    "encodings": [
+      {
+        "width": 3840,
+        "height": 2160,
+        "bitrate": 6000,
+        "framerate": 59.94,
+        "tag": "2160p",
+        "supersript": "4k"
+      },
+      {
+        "width": 2560,
+        "height": 1440,
+        "bitrate": 5000,
+        "framerate": 59.94,
+        "tag": "1440p",
+        "supersript": "HD"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "bitrate": 3500,
+        "framerate": 59.94,
+        "tag": "1080p",
+        "supersript": "HD"
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "bitrate": 2500,
+        "framerate": 59.94,
+        "tag": "720p",
+        "supersript": ""
+      },
+      {
+        "width": 854,
+        "height": 480,
+        "bitrate": 1500,
+        "framerate": 30,
+        "tag": "480p",
+        "supersript": ""
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "bitrate": 1000,
+        "framerate": 30,
+        "tag": "360p",
+        "supersript": ""
+      },
+      {
+        "width": 426,
+        "height": 238,
+        "bitrate": 500,
+        "framerate": 30,
+        "tag": "240p",
+        "supersript": ""
+      },
+      {
+        "width": 256,
+        "height": 144,
+        "bitrate": 250,
+        "framerate": 30,
+        "tag": "144p",
+        "supersript": ""
+      }
+    ]
+  },
+  {
+    "id": "nxBEX7H-KOw",
+    "addedAt": "2024-06-05T08:58:59.432Z",
+    "encodings": [
+      {
+        "width": 3840,
+        "height": 1920,
+        "bitrate": 6000,
+        "framerate": 29.97,
+        "tag": "2160p",
+        "supersript": "4k",
+        "referenceHeight": 2160
+      },
+      {
+        "width": 2560,
+        "height": 1280,
+        "bitrate": 5000,
+        "framerate": 29.97,
+        "tag": "1440p",
+        "supersript": "HD",
+        "referenceHeight": 1440
+      },
+      {
+        "width": 1920,
+        "height": 960,
+        "bitrate": 3500,
+        "framerate": 29.97,
+        "tag": "1080p",
+        "supersript": "HD",
+        "referenceHeight": 1080
+      },
+      {
+        "width": 1280,
+        "height": 640,
+        "bitrate": 2500,
+        "framerate": 29.97,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 854,
+        "height": 426,
+        "bitrate": 1500,
+        "framerate": 29.97,
+        "tag": "480p",
+        "supersript": "",
+        "referenceHeight": 480
+      },
+      {
+        "width": 640,
+        "height": 320,
+        "bitrate": 1000,
+        "framerate": 29.97,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 426,
+        "height": 212,
+        "bitrate": 500,
+        "framerate": 29.97,
+        "tag": "240p",
+        "supersript": "",
+        "referenceHeight": 240
+      },
+      {
+        "width": 256,
+        "height": 128,
+        "bitrate": 250,
+        "framerate": 29.97,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "3Tk19_Eyx5S",
+    "addedAt": "2025-08-18T22:24:59.126Z",
+    "encodings": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "bitrate": 3500,
+        "framerate": 27.63,
+        "tag": "1080p",
+        "supersript": "HD",
+        "referenceHeight": 1080
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "bitrate": 2500,
+        "framerate": 27.63,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "bitrate": 1000,
+        "framerate": 27.63,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 256,
+        "height": 144,
+        "bitrate": 250,
+        "framerate": 27.63,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "KEP9F44suKL",
+    "addedAt": "2025-08-18T20:13:55.728Z",
+    "encodings": [
+      {
+        "width": 640,
+        "height": 480,
+        "bitrate": 1000,
+        "framerate": 27.13,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 256,
+        "height": 192,
+        "bitrate": 250,
+        "framerate": 27.13,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "35GzveXX8Uz",
+    "addedAt": "2025-08-18T23:23:28.555Z",
+    "encodings": [
+      {
+        "width": 640,
+        "height": 480,
+        "bitrate": 1000,
+        "framerate": 27.58,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 256,
+        "height": 192,
+        "bitrate": 250,
+        "framerate": 27.58,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "9tVaE75Y2mP",
+    "addedAt": "2025-08-19T00:06:35.650Z",
+    "encodings": [
+      {
+        "width": 3840,
+        "height": 2160,
+        "bitrate": 6000,
+        "framerate": 23.98,
+        "tag": "2160p",
+        "supersript": "4k",
+        "referenceHeight": 2160
+      },
+      {
+        "width": 2560,
+        "height": 1440,
+        "bitrate": 5000,
+        "framerate": 23.98,
+        "tag": "1440p",
+        "supersript": "HD",
+        "referenceHeight": 1440
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "bitrate": 3500,
+        "framerate": 23.98,
+        "tag": "1080p",
+        "supersript": "HD",
+        "referenceHeight": 1080
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "bitrate": 2500,
+        "framerate": 23.98,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 854,
+        "height": 480,
+        "bitrate": 1500,
+        "framerate": 23.98,
+        "tag": "480p",
+        "supersript": "",
+        "referenceHeight": 480
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "bitrate": 1000,
+        "framerate": 23.98,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 426,
+        "height": 238,
+        "bitrate": 500,
+        "framerate": 23.98,
+        "tag": "240p",
+        "supersript": "",
+        "referenceHeight": 240
+      },
+      {
+        "width": 256,
+        "height": 144,
+        "bitrate": 250,
+        "framerate": 23.98,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "MWUgTyw7BkJ",
+    "addedAt": "2025-08-19T08:23:52.748Z",
+    "encodings": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "bitrate": 3500,
+        "framerate": 23.98,
+        "tag": "1080p",
+        "supersript": "HD",
+        "referenceHeight": 1080
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "bitrate": 2500,
+        "framerate": 23.98,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "bitrate": 1000,
+        "framerate": 23.98,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 256,
+        "height": 144,
+        "bitrate": 250,
+        "framerate": 23.98,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "V2D7gHUWasE",
+    "addedAt": "2025-09-17T21:35:07.302Z",
+    "encodings": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "bitrate": 3500,
+        "framerate": 25,
+        "tag": "1080p",
+        "supersript": "HD",
+        "referenceHeight": 1080
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "bitrate": 2500,
+        "framerate": 25,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "bitrate": 1000,
+        "framerate": 25,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 256,
+        "height": 144,
+        "bitrate": 250,
+        "framerate": 25,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  },
+  {
+    "id": "wQaojcKbwnz",
+    "addedAt": "2025-10-02T16:54:33.101Z",
+    "encodings": [
+      {
+        "width": 1516,
+        "height": 1706,
+        "bitrate": 3500,
+        "framerate": 11.15,
+        "tag": "1080p",
+        "supersript": "HD",
+        "referenceHeight": 1080
+      },
+      {
+        "width": 1010,
+        "height": 1136,
+        "bitrate": 2500,
+        "framerate": 11.15,
+        "tag": "720p",
+        "supersript": "",
+        "referenceHeight": 720
+      },
+      {
+        "width": 504,
+        "height": 568,
+        "bitrate": 1000,
+        "framerate": 11.15,
+        "tag": "360p",
+        "supersript": "",
+        "referenceHeight": 360
+      },
+      {
+        "width": 200,
+        "height": 226,
+        "bitrate": 250,
+        "framerate": 11.15,
+        "tag": "144p",
+        "supersript": "",
+        "referenceHeight": 144
+      }
+    ]
+  }
+]

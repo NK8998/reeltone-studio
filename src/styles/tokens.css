@@ -1,0 +1,30 @@
+:root {
+  color-scheme: light;
+  --canvas: #ebebe4;
+  --surface: #f8f9f7;
+  --sidebar: #e9f1ec;
+  --secondary: #edeff0;
+  --tint: #e1eaea;
+  --border: #c2c9cc;
+  --line: #dbe1de;
+  --primary: #336062;
+  --primary-hover: #1d3a3c;
+  --brand-secondary: #498588;
+  --brand-interactive: #5ea9ac;
+  --accent: #76d2d6;
+  --text: #141616;
+  --body: #383b3d;
+  --support: #535959;
+  --muted: #626969;
+  --inverse: #f8f9f7;
+  --success: #276146;
+  --success-bg: #e4efe7;
+  --warning: #765017;
+  --warning-bg: #f3ebd7;
+  --danger: #9d3b3c;
+  --danger-bg: #f5e6e5;
+  --font: "Inter Variable", Inter, system-ui, sans-serif;
+  --heading: "Manrope Variable", "Inter Variable", system-ui, sans-serif;
+  --radius: 12px;
+  --sidebar-width: 234px;
+}
