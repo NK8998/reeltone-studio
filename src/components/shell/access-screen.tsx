@@ -9,7 +9,7 @@ export function AccessScreen({ mode, configured, error, next, editor, streamUrl 
   const denied = mode === 'denied';
   const unavailable = mode === 'unavailable';
   const unavailableSignIn = mode === 'signin' && !configured;
-  const url = `/api/auth/login?${new URLSearchParams({ next: next ?? '/live/titles', ...(denied ? { switch: '1' } : {}) })}`;
+  const url = `/api/auth/login?${new URLSearchParams({ next: next ?? '/live/titles' })}`;
   return <main className="access-layout">
     <div className="access-panel">
       <header><Brand large /></header>

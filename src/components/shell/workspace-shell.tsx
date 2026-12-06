@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Clapperboard, LibraryBig, ListChecks, ExternalLink, ChevronsUpDown, Menu, X, LogOut, Radio, FlaskConical, Users } from 'lucide-react';
+import { ArrowLeftRight, Clapperboard, LibraryBig, ListChecks, ExternalLink, ChevronsUpDown, Menu, X, LogOut, Radio, FlaskConical, Users } from 'lucide-react';
 import { useState, type ReactNode } from 'react';
 import { useStudio } from '@/data/workspace';
 import { Brand } from './brand';
@@ -45,9 +45,12 @@ export function WorkspaceShell({ children }: { children: ReactNode }) {
           </summary>
           <div className="account-dropdown">
             {mode === 'live' && editor.role === 'admin' && <Link href="/live/admin/users" className="button button-quiet"><Users size={16} /> Manage users</Link>}
-            {mode === 'live' ? <form action="/api/auth/logout" method="post">
-              <button className="button button-quiet" type="submit"><LogOut size={16} /> Sign out</button>
-            </form> : <Link href="/sign-in" className="button button-quiet"><LogOut size={16} /> Exit Demo</Link>}
+            {mode === 'live' ? <>
+              <a href="/api/auth/login" className="button button-quiet"><ArrowLeftRight size={16} aria-hidden="true" /> Switch account</a>
+              <form action="/api/auth/logout" method="post">
+                <button className="button button-quiet" type="submit"><LogOut size={16} /> Sign out</button>
+              </form>
+            </> : <Link href="/sign-in" className="button button-quiet"><LogOut size={16} /> Exit Demo</Link>}
           </div>
         </details>
       </div>

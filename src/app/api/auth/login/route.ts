@@ -15,9 +15,9 @@ export async function GET(request: NextRequest) {
     const destination = oidc.buildAuthorizationUrl(await signInProvider(), {
       redirect_uri: new URL('/api/auth/callback', config.origin).href,
       scope: 'openid profile',
+      prompt: 'login',
       code_challenge: await oidc.calculatePKCECodeChallenge(attempt.verifier), code_challenge_method: 'S256',
       state: attempt.state, nonce: attempt.nonce,
-      ...(request.nextUrl.searchParams.get('switch') === '1' ? { prompt: 'login' } : {}),
     });
     const response = NextResponse.redirect(destination);
     await writeCookie(response, attemptCookie, attempt);
