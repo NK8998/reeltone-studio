@@ -75,7 +75,7 @@ export type Job = {
 };
 export type Upload = { id: string; uploadUrl?: string; expiresAt: string };
 export type Preview = { url: string; encodings?: Encoding[]; runtime?: number; isSample?: boolean };
-export type Editor = { name: string; avatar?: string };
+export type Editor = { name: string; avatar?: string; role?: 'user' | 'admin' };
 
 export type TitleChange = { name: string } & { [K in keyof Metadata]?: Metadata[K] | null };
 export type SeriesChange = { name: string; description: string; artwork?: string | null };

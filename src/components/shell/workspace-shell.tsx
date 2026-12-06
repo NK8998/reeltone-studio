@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Clapperboard, LibraryBig, ListChecks, ExternalLink, ChevronsUpDown, Menu, X, LogOut, Radio, FlaskConical } from 'lucide-react';
+import { Clapperboard, LibraryBig, ListChecks, ExternalLink, ChevronsUpDown, Menu, X, LogOut, Radio, FlaskConical, Users } from 'lucide-react';
 import { useState, type ReactNode } from 'react';
 import { useStudio } from '@/data/workspace';
 import { Brand } from './brand';
@@ -40,10 +40,11 @@ export function WorkspaceShell({ children }: { children: ReactNode }) {
             <span className="avatar">{editor.avatar
               ? <img src={editor.avatar} alt="" referrerPolicy="no-referrer" />
               : editor.name.split(/\s+/).slice(0, 2).map((part) => part.charAt(0).toUpperCase()).join('')}</span>
-            <span className="account-label"><strong>{editor.name}</strong><small>Studio Editor</small></span>
+            <span className="account-label"><strong>{editor.name}</strong><small>{editor.role === 'admin' ? 'Administrator' : 'Studio Editor'}</small></span>
             <ChevronsUpDown size={16} className="account-toggle" />
           </summary>
           <div className="account-dropdown">
+            {mode === 'live' && editor.role === 'admin' && <Link href="/live/admin/users" className="button button-quiet"><Users size={16} /> Manage users</Link>}
             {mode === 'live' ? <form action="/api/auth/logout" method="post">
               <button className="button button-quiet" type="submit"><LogOut size={16} /> Sign out</button>
             </form> : <Link href="/sign-in" className="button button-quiet"><LogOut size={16} /> Exit Demo</Link>}
@@ -55,7 +56,7 @@ export function WorkspaceShell({ children }: { children: ReactNode }) {
       <header className="topbar">
         <button className="mobile-menu icon-button button button-quiet" type="button" aria-label="Open navigation"
           aria-expanded={menu} aria-controls="studio-navigation" onClick={() => setMenu(true)}><Menu size={21} /></button>
-        {pathname.split('/').length > 3 && <span className="workspace-label">{current.label}</span>}
+        {pathname.split('/').length > 3 && <span className="workspace-label">{segment === 'admin' ? 'Users' : current.label}</span>}
         <div className="mode-controls">
           {mode === 'demo' && <span className="demo-indicator"><span aria-hidden /> Demo mode</span>}
           <nav className="mode-switch" aria-label="Workspace mode">

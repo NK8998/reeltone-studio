@@ -1,4 +1,5 @@
 import 'server-only';
+import { cache } from 'react';
 import {
   StudioError, type Command, type Encoding, type Job, type JobStatus, type Metadata, type Playable, type Season, type Series, type Title,
 } from '../contracts';
@@ -42,7 +43,7 @@ function group(row: GroupRow): Series {
     titleIds: row.titles?.map((item) => item.id) };
 }
 
-async function request<T>(token: string, path: string, method = 'GET', body?: unknown): Promise<T> {
+export async function request<T>(token: string, path: string, method = 'GET', body?: unknown): Promise<T> {
   const config = liveConfig();
   if (!config) throw new StudioError('Configure ReelTone Server and Studio sign-in to use Live mode.', 503);
   let response: Response;
@@ -66,9 +67,14 @@ async function request<T>(token: string, path: string, method = 'GET', body?: un
   return payload as T;
 }
 
-export function verifyEditor(token: string) {
-  return request<TitleRow[]>(token, studio + '/titles');
-}
+export const verifyEditor = cache(async (token: string) => {
+  try { return await request<{ role: 'user' | 'admin' }>(token, studio + '/access'); }
+  catch (error) {
+    if (!(error instanceof StudioError) || error.status !== 404) throw error;
+    await request<TitleRow[]>(token, studio + '/titles');
+    return { role: 'user' } as const;
+  }
+});
 
 async function batches<T, R>(items: T[], run: (item: T) => Promise<R>) {
   const results: R[] = [];

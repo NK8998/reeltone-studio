@@ -30,7 +30,14 @@ export async function GET(request: NextRequest) {
       expiresAt: Date.now() + Math.min(tokens.expires_in ?? 3600, 3600) * 1000,
     });
     return response;
-  } catch {
+  } catch (error) {
+    if (error instanceof oidc.AuthorizationResponseError && error.error === 'access_denied' &&
+        request.nextUrl.searchParams.get('state') === attempt.state) {
+      const denied = NextResponse.redirect(new URL('/access-denied', config.origin));
+      denied.cookies.delete(attemptCookie);
+      denied.cookies.delete(sessionCookie);
+      return denied;
+    }
     return failure;
   }
 }

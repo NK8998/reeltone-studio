@@ -60,6 +60,6 @@ export function signInProvider() {
 }
 
 export function safeNext(value: string | null) {
-  return value && /^\/live\/(titles|series|jobs|media)(?:[/?#]|$)/.test(value)
+  return value && /^\/live\/(titles|series|jobs|media|admin)(?:[/?#]|$)/.test(value)
     && !/[\\\u0000-\u001f\u007f]/.test(value) ? value : '/live/titles';
 }
