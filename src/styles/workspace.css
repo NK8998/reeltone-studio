@@ -109,16 +109,22 @@
 .row-open { display: inline-flex; align-items: center; min-height: 34px; padding: 4px; font-weight: 650; color: var(--primary); }
 .row-open:hover { text-decoration: underline; text-underline-offset: 3px; }
 .table-footer { padding: 11px 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .8125rem; }
-.access-layout { min-height: 100dvh; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-.access-panel { padding: clamp(24px, 5vw, 72px); display: grid; grid-template-rows: min-content 1fr; justify-items: start; background: var(--surface); }
-.access-content { align-self: center; max-width: 490px; display: grid; gap: 14px; padding: 36px 0; }
-.access-content h1 { font-size: clamp(2rem, 4vw, 3rem); }
+.access-layout { min-height: 100dvh; display: grid; grid-template-columns: minmax(0, 53fr) minmax(0, 47fr); }
+.access-panel { padding: clamp(24px, 3.5vw, 64px) clamp(32px, 5vw, 96px); display: grid; grid-template-rows: auto 1fr; background: var(--surface); }
+.access-content { align-self: center; justify-self: center; width: min(100%, 25rem); display: grid; gap: 14px; padding-block: clamp(40px, 7vh, 80px); }
+.access-content h1 { font-size: clamp(2rem, 4vw, 2.85rem); line-height: 1.09; text-wrap: balance; }
 .access-content p { color: var(--support); }
 .access-note { font-size: .875rem; }
 .access-icon { display: grid; place-items: center; height: 45px; width: 45px; border-radius: 10px; background: var(--tint); color: var(--primary); }
 .access-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 7px; }
 .access-image { position: relative; background: var(--primary-hover); }
-.access-image img { width: 100%; height: 100%; position: absolute; object-fit: cover; object-position: 65% 50%; }
+.access-image img { width: 100%; height: 100%; position: absolute; object-fit: cover; object-position: 72% 50%; }
+@media (max-width: 740px) {
+  .access-layout { grid-template-columns: minmax(0, 1fr); }
+  .access-panel { padding: 24px clamp(16px, 5vw, 40px); }
+  .access-content { align-self: start; padding-block: clamp(40px, 9vh, 72px) 40px; }
+  .access-image { display: none; }
+}
 @media (max-width: 1040px) {
   :root { --sidebar-width: 188px; }
   .topbar { padding-inline: 23px; }
@@ -145,9 +151,7 @@
   .mode-switch > :is(a, span) { gap: 4px; padding-inline: 6px; }
   .demo-indicator { font-size: .75rem; padding-inline: 5px; }
   .workspace-label { display: none; }
-  .access-layout { grid-template-columns: 1fr; min-height: 100dvh; }
-  .access-panel { min-height: 75dvh; }
-  .access-image { min-height: 190px; }
+  .access-actions .button { min-height: 44px; }
 }
 
 .catalog-mobile, .jobs-mobile { display: none; }

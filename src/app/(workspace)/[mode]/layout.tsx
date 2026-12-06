@@ -22,8 +22,7 @@ export default async function ModeLayout({ children, params }: { children: React
     } catch (error) {
       if (error instanceof StudioError && error.status === 403) redirect('/access-denied');
       if (error instanceof StudioError && error.status === 401) redirect('/sign-in?error=expired');
-      return <AccessScreen mode="unavailable" streamUrl={streamUrl()} configured
-        error={error instanceof StudioError ? error.message : 'ReelTone Server is unavailable.'} />;
+      return <AccessScreen mode="unavailable" streamUrl={streamUrl()} configured />;
     }
   }
   return <WorkspaceProvider key={mode} mode={mode} editor={editor} streamUrl={streamUrl()}>
